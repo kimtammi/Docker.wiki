@@ -8,7 +8,7 @@ Tärkeimmät komennot löytyvät seuraavasta kuvasta.
 ![Docker-komennot](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png) 
 
 ## Trilium Notes
-Trilium Notes -palvelinta käytetään docker-kontin kautta. Trillium käyttää porttia ´8080´, joka on jo topmcat-palvelimen käytössä. Portti udelleen ohjataan porttiin´9000´
+Trilium Notes -palvelinta käytetään docker-kontin kautta. Trillium käyttää porttia `8080`, joka on jo topmcat-palvelimen käytössä. Portti udelleen ohjataan porttiin`9000`
 
 ### Asennus
 Trillium notes -palvelimeen image asennetaan komenolla ´docker pull zadam/trillium`,
